@@ -1,0 +1,27 @@
+Package: com.michirose.telegraphica.ios.ipad51
+Name: Telegraphica iPad 5.1
+Version: 0.1.0~preview1-57
+Description: Experimental iPad application for iOS 5.1.
+Architecture: iphoneos-arm
+Maintainer: Telegraphica
+Section: Networking
+Depends: firmware (>= 5.1), firmware (<< 6.0), net.angelxwind.appsyncunified
+Filename: ./com.michirose.telegraphica.ios.ipad51_0.1.0-preview1-57_iphoneos-arm.deb
+Size: 13496416
+MD5sum: 950bdb3400fb256d134d4aa854ab2cb8
+SHA1: e93d66b9e6a829b4308065c4cdc7cc4c4aa0cb31
+SHA256: 1805925af710ed59b83b950d471f2cebd93b3d9d46b367b2389b9133eabc1bb6
+
+Package: com.michirose.telegraphica.coreprobe.ios51
+Name: Telegraphica Core Check 5.1
+Version: 0.1.0~preview1-1
+Description: Experimental iPad application for iOS 5.1.
+Architecture: iphoneos-arm
+Maintainer: Telegraphica
+Section: Networking
+Depends: firmware (>= 5.1), firmware (<< 6.0), net.angelxwind.appsyncunified
+Filename: ./com.michirose.telegraphica.coreprobe.ios51_0.1.0-preview1-1_iphoneos-arm.deb
+Size: 12109964
+MD5sum: 30611ed2fe7c186c6a66b16d1049a6a5
+SHA1: e8aea9fe36ea8326f44161300b0e48a328ce8f58
+SHA256: d35b6d75052e40ddfe8f631e3fa406931eb2060707cde9e45ae75f5b6dd30533

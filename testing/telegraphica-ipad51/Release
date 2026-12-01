@@ -1,0 +1,16 @@
+Origin: MiChiRose Telegraphica iPad 5.1 Test
+Label: Telegraphica iPad 5.1 Test
+Suite: stable
+Version: 0.1
+Codename: testing
+Architectures: iphoneos-arm
+Components: main
+Description: Isolated Telegraphica iPad 5.1 test
+MD5Sum:
+ 55ccdb95e56085016d8238413a845abd 1151 Packages
+ 10b83d81ecbe3688981a64a4df52b6b9 526 Packages.gz
+ f3009b7643a08e8f4d9d8310616e79dd 614 Packages.bz2
+SHA256:
+ f4c4fe5ea4b4054c33bd7c4fd0ab850d3e789f250a4dd4a1a5cefc8f0eada6ad 1151 Packages
+ 21bdc46d472b6fa79d537ea5af930c0da8f4c5875e865436988af982c60419b5 526 Packages.gz
+ 92516f396c0bfb21b3e52392ff5db4b5caf68af6017d343f49763c2b057c59f5 614 Packages.bz2
