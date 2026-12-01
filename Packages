@@ -185,7 +185,7 @@ SHA256: a8a5a13617c60972780fcfe88dabb1aa1ebce10d128628f82a671f2ff7947f27
 
 Package: com.michirose.jim.ios5
 Name: Jim (iPad 1)
-Version: 0.1.0-22
+Version: 0.1.0-23
 Architecture: iphoneos-arm
 Section: Networking
 Priority: optional
@@ -196,15 +196,15 @@ Replaces: com.michirose.jim.ios6, com.michirose.jim.ios9
 Homepage: https://michirose.github.io/cydia/depictions/jim/
 Depiction: https://michirose.github.io/cydia/depictions/jim/
 Icon: https://michirose.github.io/cydia/depictions/jim/icon.png
-Installed-Size: 938
-Description: Jim Classic: native Jimm.online messenger. Build 22.
+Installed-Size: 955
+Description: Jim Classic: native Jimm.online messenger. Build 23.
  Two-column layout in portrait and landscape on iPad 1 with iOS 5.1.1. Updates through Cydia.
  Notification settings, muted chats, history search, avatars, X-statuses and photos.
  iPad 1 device verification pending.
  No background notifications. Requires compatible AppSync Unified.
  Cydia updates preserve app data. USB/IPA migration is not supported.
-Filename: jim_0.1.0-22_ios5_iphoneos-arm.deb
-Size: 493558
-MD5sum: 2ec23d93d901292e83489178d061b679
-SHA1: 33aede9b6d5b00a4e42b008b4125414bb09b9442
-SHA256: df8e4664c2784c40174763b47e26ba0ad0f250a6783eff3693d7650af0b244cd
+Filename: jim_0.1.0-23_ios5_iphoneos-arm.deb
+Size: 494200
+MD5sum: 92f84a3084bc2de5321bef97d7149038
+SHA1: fd7914988c8469b424e745e367aa30cd2d484232
+SHA256: 59e2883764576d9c32a7e6b8e34bf10dd67452d5061dc701df455b28caa4e43b
