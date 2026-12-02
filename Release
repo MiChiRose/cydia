@@ -7,10 +7,10 @@ Architectures: iphoneos-arm
 Components: main
 Description: MiChiRose repository for iOS apps, tweaks and utilities
 MD5Sum:
- 60135a668ce4250c8a2802924384f4b7 9671 Packages
- afc3d602d0adcba999700df31140e8e1 3163 Packages.gz
- c09aa7d2fed163577eb31cd5bd024c77 3296 Packages.bz2
+ 7b81d4f4d59b02a38485915c07b9ceaf 9671 Packages
+ ef6c10a2a3210c1cf47dfcb41c640c21 3158 Packages.gz
+ 75155d56eb04ec6e98bea673ea648b4f 3306 Packages.bz2
 SHA256:
- 2cb3057224e6841594d1c88cfb8a1e55605de3696b071f64bf4f553191d1a13b 9671 Packages
- 7fef3961503a20e5624f2f8aace9b029435a68b1c60c7127589809b2b4470cdc 3163 Packages.gz
- 72bbc169ca566a26245b0c9dd327fbb0e46a6747157e8b181c4354b36cb597e3 3296 Packages.bz2
+ f3532bc7440442d81a2bf5262f9084d9be847bcde75ed75c1e2cddb6a01c9800 9671 Packages
+ abd852b24b63c79f6bc26d22a747ca30414cba35d1cb30142eaef36a9bfc1a86 3158 Packages.gz
+ 05cd725154b7c4a0ff22212d4b269c0ae2ddc0a5630877511b3a1e8fdc48b7a0 3306 Packages.bz2
