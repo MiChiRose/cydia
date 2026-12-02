@@ -208,3 +208,29 @@ Size: 494314
 MD5sum: af1af9475d0d743dabb55581df2b66b2
 SHA1: 98f74cddb9b475095817debd216fa3f855447bcd
 SHA256: 697ab5b01043c27b5e01093cd52bd868862c8e1bc87cef39ca7402f4683df280
+
+Package: com.michirose.jim.universal
+Name: Jim (iOS 5–10)
+Version: 0.1.0-25
+Architecture: iphoneos-arm
+Section: Networking
+Priority: optional
+Maintainer: MiChiRose
+Depends: firmware (>= 5.1.1), firmware (<< 11.0), net.angelxwind.appsyncunified, uikittools
+Conflicts: com.michirose.jim.ios5, com.michirose.jim.ios6, com.michirose.jim.ios9
+Replaces: com.michirose.jim.ios5, com.michirose.jim.ios6, com.michirose.jim.ios9
+Homepage: https://michirose.github.io/cydia/depictions/jim/
+Depiction: https://michirose.github.io/cydia/depictions/jim/
+Icon: https://michirose.github.io/cydia/depictions/jim/icon.png
+Installed-Size: 955
+Description: Jim Classic: native Jimm.online messenger. Build 25.
+ Native layouts for iPhone and iPad. Targets iOS 5.1.1 through iOS 10.x.
+ Notification settings, muted chats, history search, avatars, X-statuses and photos.
+ Test package. Physical verification on iOS 10 and iPad mini 1 is pending.
+ No background notifications. Requires compatible AppSync Unified.
+ Cydia updates preserve app data. USB/IPA migration is not supported.
+Filename: jim_0.1.0-25_universal_iphoneos-arm.deb
+Size: 494846
+MD5sum: ffdcd0ad6bd76fc0c00d4105e6052ff9
+SHA1: 7b3edd1eb251d40ef9e5664dad1b56500a26daf0
+SHA256: 68434e4c36485946a13b56607ac5164f64381c9499d261ddc58f5bddf6cbc824
